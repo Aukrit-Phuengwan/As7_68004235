@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="video-wrap">
+        <video id="bgVideo" autoplay muted loop playsinline>
+            <source src="91069-628462649.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+    </div>
+
+    <main class="main-box">
+        <div class="form-card">
+            <h1>แบบฟอร์มลงทะเบียน</h1>
+
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="fullname">ชื่อ-นามสกุล:</label>
+                    <input type="text" id="fullname" placeholder="กรุณากรอกชื่อ-นามสกุล">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล:</label>
+                    <input type="email" id="email" placeholder="example@domain.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">รหัสผ่าน:</label>
+                    <input type="password" id="password">
+                </div>
+
+                <div class="form-group gender-group">
+                    <label>เพศ:</label>
+                    <div class="radio-row">
+                        <label class="radio-item">
+                            <input type="radio" name="gender" value="ชาย">
+                            <span>ชาย</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="gender" value="หญิง">
+                            <span>หญิง</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="position">ตำแหน่ง:</label>
+                    <select id="position">
+                        <option value="Web Development">Web Development</option>
+                        <option value="Mobile App">Mobile App</option>
+                        <option value="Manager">Manager</option>
+                        <option value="Developer">Developer</option>
+                        <option value="Designer">Designer</option>
+                        <option value="Marketing">Marketing</option>
+                    </select>
+                </div>
+
+                <div class="button-row">
+                    <button type="submit" class="btn btn-blue">ลงทะเบียน</button>
+                    <button type="reset" class="btn btn-red">ล้างข้อมูล</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <div class="video-controls">
+        <button id="playBtn" class="control-btn play-btn">Play</button>
+        <button id="stopBtn" class="control-btn stop-btn">Stop</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

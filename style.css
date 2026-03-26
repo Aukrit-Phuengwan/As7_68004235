@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.video-wrap {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.video-wrap video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.08);
+    z-index: 1;
+}
+
+.main-box {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px 110px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 560px;
+    background: rgba(245, 241, 241, 0.82);
+    border-radius: 14px;
+    padding: 34px 28px 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(4px);
+}
+
+.form-card h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 28px;
+    color: #222;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group select {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #cfd4da;
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 15px;
+    background: #f9f9f9;
+    outline: none;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus,
+.form-group select:focus {
+    border-color: #9fb7ff;
+    background: #fff;
+}
+
+.gender-group {
+    margin-bottom: 18px;
+}
+
+.radio-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 4px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #333;
+}
+
+.radio-item input {
+    transform: scale(1.05);
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.btn {
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-blue {
+    background: #0d6efd;
+}
+
+.btn-blue:hover {
+    background: #0b5ed7;
+}
+
+.btn-red {
+    background: #dc3545;
+}
+
+.btn-red:hover {
+    background: #bb2d3b;
+}
+
+.video-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 16px;
+    z-index: 5;
+}
+
+.control-btn {
+    min-width: 78px;
+    height: 42px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    background: rgba(20, 20, 20, 0.78);
+    color: #fff;
+}
+
+.play-btn {
+    border-color: #f0c000;
+    box-shadow: 0 0 0 1px rgba(240, 192, 0, 0.15);
+}
+
+.stop-btn {
+    border-color: #c52b3d;
+    box-shadow: 0 0 0 1px rgba(197, 43, 61, 0.15);
+}
+
+.control-btn:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 700px) {
+    .form-card {
+        max-width: 95%;
+        padding: 26px 18px 24px;
+    }
+
+    .form-card h1 {
+        font-size: 23px;
+    }
+
+    .button-row {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .radio-row {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+}
